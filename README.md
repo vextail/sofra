@@ -2,6 +2,10 @@
 
 > **Kestirmeden önce okuyun.** Bu takım bilgisayarda tasarlandı, henüz hiç üretilmedi. Sandalyenin ayağını dışa açan yana itmede hesaplanan güvenlik payı 1,2-1,4 çıktı, hedef 2 idi. Önce bir numune yapın, yük denemesinden geçirin ve bir mobilya mühendisine ya da deneyimli bir ustaya inceletin.
 
+![SOFRA masa takımı mutfakta, bilgisayar görüntüsü](sofra-mutfak.png)
+
+*Bilgisayar görüntüsü, gerçek fotoğraf değil.*
+
 Yapay zekaya (Claude Opus 5.6) yazılan beş cümleden çıkan üretim dosyaları:
 
 > ikea gibi bir mutfak masası takımı tasarla. parçaları üret. el kitabını oluştur. kutula. sevkiyata hazır olsun.
