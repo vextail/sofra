@@ -1,0 +1,38 @@
+SOFRA - mutfak masası ve dört sandalye
+Klasör rehberi, sürüm 1.0, Aralık 2026
+
+1-parcalar
+  levha-dxf          CNC'ye yüklenecek levhalar (2440 x 1220 mm, birim mm, AutoCAD R12)
+  parca-dxf          Her parça tek başına
+  parca-step         3B modeller ve takımın tamamı
+  parca-cizimleri.pdf  Levha planı, ölçüler, delik ve kenar deliği çizelgeleri
+  uretim-plani.pdf     Alınacak malzeme, iş sırası, kalite kontrol
+
+2-el-kitabi
+  SOFRA-el-kitabi.pdf  16 sayfa A4. %100 ölçekte, çift yüz, tel dikiş basılır. Takım başına 3 adet.
+
+3-ambalaj
+  koli-bicak-dxf       Üç kolinin ve bağlantı kutusunun açılımı
+  koli-baskisi-*.pdf   Koli yüzü, 1:1, tek renk siyah
+  paketleme-plani.pdf  Dizilim, ölçü, ağırlık, desi, paketleme sırası
+
+4-sevkiyat
+  koli-etiketleri-100x150.pdf   1/3, 2/3, 3/3
+  sevk-belgeleri.pdf            Çeki listesi ve sevkiyat kontrol listesi
+  ceki-ve-malzeme-listesi.xlsx  Takım sayısını yazın, hepsi hesaplanır
+
+DXF katmanları
+  LEVHA                  Levha sınırı, kesilmez
+  KESIM_DIS              Dış hat. Takım yolu çizginin dışından geçer.
+  KESIM_IC               İç pencere. Takım yolu çizginin içinden geçer.
+  DELIK_7_BOYDAN         Ø7, boydan boya
+  DELIK_10_DERIN_15      Ø10, 15 mm derin (öbürleri aynı düzende)
+  ETIKET                 Parça harfi, kesilmez
+  Sırtlık yuvası (D, KESIM_IC) ve sırtlık dilinin dibindeki yuvarlaklar (G) Ø6 uçla kesilir.
+  Kalan hatlarda en fazla Ø10 mm uç kullanın. Parçalar arası boşluk en az 11 mm.
+  Kenar delikleri DXF'te yoktur, parca-cizimleri.pdf içindeki çizelgededir.
+
+Önemli
+  Tasarım bilgisayarda hesaplandı, elle denenmedi. Seri üretimden önce bir numune yapın,
+  sandalyeyi yana itme dahil yük denemesinden geçirin ve yetkin birine inceletin.
+  Üretici, adres, alıcı, parti ve belge numaraları bilerek boş bırakıldı.
